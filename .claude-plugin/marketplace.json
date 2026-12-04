@@ -1,0 +1,12 @@
+{
+  "name": "connitti",
+  "description": "Connitti's plugins for coding agents",
+  "owner": { "name": "Connitti", "url": "https://connitti.com" },
+  "plugins": [
+    {
+      "name": "venu",
+      "source": "./plugins/venu",
+      "description": "Land code on main through Venu: your own copy of main, tests that run for you, and a main that stays green."
+    }
+  ]
+}

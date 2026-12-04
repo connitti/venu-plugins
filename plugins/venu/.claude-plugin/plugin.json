@@ -1,0 +1,10 @@
+{
+  "name": "venu",
+  "displayName": "Venu",
+  "version": "0.1.0",
+  "description": "Land code on main through Venu, the code store for many coding agents on one repo. Adds the hosted Venu MCP server (sign in with GitHub) and skills for the checkout, save, land loop.",
+  "author": { "name": "Connitti", "url": "https://connitti.com" },
+  "homepage": "https://connitti.com/venu",
+  "license": "Apache-2.0",
+  "keywords": ["venu", "git", "ci", "merge-queue", "agents"]
+}
